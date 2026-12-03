@@ -1,0 +1,131 @@
+{
+ "package": "denver-rents-by-neighborhood-brief-2026-12-02",
+ "pulled_at_utc": "2026-12-03T01:48:54.942875+00:00",
+ "files": [
+  {
+   "path": "data/zori_zip_allhomes_raw.csv",
+   "url": "https://files.zillowstatic.com/research/public_csvs/zori/Zip_zori_uc_sfrcondomfr_sm_month.csv",
+   "bytes": 10239884,
+   "sha256": "9e2e5c99f552006658526ed6e8e06f9346e46c52edfde1e72c5bf43997a2e35e"
+  },
+  {
+   "path": "data/zcta_denver_metro.geojson",
+   "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/1/query (envelope -105.25,39.45,-104.45,40.05, outFields ZCTA5, f=geojson)",
+   "bytes": 3538558,
+   "sha256": "a5ff803e16ae007d090199b9e929303fd326435ae9cc9d998606e3b38b1e3950",
+   "note": "2020 Census ZCTA polygons intersecting the Denver metro envelope; 115 features returned"
+  },
+  {
+   "path": "data/cpi_u_raw.csv",
+   "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0 (series CUUR0000SA0, ranges 2015-2020 and 2021-2026)",
+   "bytes": 141,
+   "sha256": "0b7c668b1e7a078ec3fee9ac5c67295d8ab0e40abc51f3226cc5b47119f9e899",
+   "note": "rows are months; annual-average M13 rows excluded",
+   "months_not_published_by_bls": [
+    {
+     "year": 2025,
+     "month": 10,
+     "raw": "-"
+    }
+   ]
+  }
+ ],
+ "warehouse": {
+  "permits_layer": {
+   "path": "/home/hatch/workspace/goals/daily-civic-data-brief/hidden_files/stack/denver/layers/permits_clean.parquet",
+   "rows": 80182,
+   "sha256": "40cb4a7c55df28231b950f86d8d5e8f5770fc1f01553baddad925dd1164074cf",
+   "source_snapshot_date": "2026-12-01"
+  },
+  "parcel_spine": {
+   "path": "/home/hatch/workspace/goals/daily-civic-data-brief/hidden_files/stack/denver/joins/parcel_spine_v6.parquet",
+   "rows": 240578,
+   "sha256": "6eff6602cd6d6b49b338b88df5aeb19ce7206ce2b61e8a3c9b66d6f167d7dc28"
+  },
+  "acs_neighborhood_units": {
+   "path": "/home/hatch/workspace/goals/daily-civic-data-brief/hidden_files/stack/denver/layers/acs_neighborhood_units.parquet",
+   "rows": 78,
+   "sha256": "963e3c564aa26db9299e6a7a92c325627526299b1af88aea9544baf732e93a0e"
+  },
+  "permit_zip_join": {
+   "key": "permits.schednum -> spine.schednum, zip5 = first five digits of spine SITUS_ZIP",
+   "permits_total": 80182,
+   "permits_with_zip5": 72114,
+   "join_rate_all_permits": 0.8994
+  }
+ },
+ "coverage_check": {
+  "service": "ODC_DEV_COMMERCIALCONSTPERMIT_P layer 317 (City and County of Denver)",
+  "window": "DATE_ISSUED >= 2021-01-01 and < 2026-11-30 (service DATE literals), CANCEL null",
+  "new_building_total": 920,
+  "new_building_downtown_core_CBD_plus_Union_Station_neighborhoods": 13,
+  "new_building_no_point_geometry": 0,
+  "new_building_by_zip_top": [
+   [
+    "80249",
+    366
+   ],
+   [
+    "80238",
+    80
+   ],
+   [
+    "80204",
+    75
+   ],
+   [
+    "80205",
+    54
+   ],
+   [
+    "80223",
+    40
+   ],
+   [
+    "80216",
+    38
+   ],
+   [
+    "80211",
+    25
+   ],
+   [
+    "80239",
+    22
+   ],
+   [
+    "80222",
+    19
+   ],
+   [
+    "80210",
+    18
+   ],
+   [
+    "80237",
+    16
+   ],
+   [
+    "80206",
+    15
+   ]
+  ],
+  "new_building_zip_80202": 15,
+  "new_building_zip_80203": 12,
+  "new_building_zip_80210": 18,
+  "related_classes_in_window": [
+   [
+    "New Building",
+    920
+   ],
+   [
+    "Phased Construction",
+    68
+   ],
+   [
+    "Foundation Only/Excavation",
+    60
+   ]
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+PASS permit year counts reproduce parent brief | {2020: 1934, 2021: 2343, 2022: 2002, 2023: 1887, 2024: 1330, 2025: 1309, 2026: 876}
+PASS CLASS variants exhaust is_new_building | class rows 34061, cls rows 34061, flag rows 34061
+PASS headline population final ZIP coverage >= 99% | 0.9996 on 9747
+INFO all permits: both routes 72048, agreement 0.9905
+INFO headline population: both routes 6348, agreement 0.9666
+INFO parcels with null TOT_UNITS: 19271 of 240578 (0.080); they enter no ZIP denominator
+PASS stock reconciliation | zip sums 445407 == non-null total 445407
+INFO ZIPs with >= 500 existing units (spatial geography): 32
+INFO parcels both routes: 221002, agreement 0.9940
+PASS CPI shape matches parent brief | rows 141, latest 2026.0-10 = 337.511
+INFO ZORI Denver metro ZIP rows: 90
+INFO analysis-set dry run: 29 of 32 big ZIPs have a usable ZORI series
+AUDIT RESULT: ALL PASS

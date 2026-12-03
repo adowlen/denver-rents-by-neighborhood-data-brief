@@ -1,0 +1,727 @@
+{
+ "series": "ZORI all-homes smoothed, ZIP level, Denver-Aurora-Lakewood metro rows",
+ "deflator": "BLS CPI-U CUUR0000SA0, October 2026 dollars, same as parent brief",
+ "permit_population": "active new-building permits issued 2021-01-01 to 2026-11-29, permitted buildings not units",
+ "analysis_set": {
+  "zips": 29,
+  "rule": "usable ZORI series and at least 500 existing Denver units (parcel spine TOT_UNITS, geographic ZIP)",
+  "dropped_big_zips": [
+   {
+    "zip": "80235",
+    "existing_units": 1666,
+    "permits_nb_2021_2026": 2,
+    "reason": "no usable ZORI series under the stated rule"
+   },
+   {
+    "zip": "80236",
+    "existing_units": 6747,
+    "permits_nb_2021_2026": 95,
+    "reason": "no usable ZORI series under the stated rule"
+   },
+   {
+    "zip": "80290",
+    "existing_units": 715,
+    "permits_nb_2021_2026": 0,
+    "reason": "no usable ZORI series under the stated rule"
+   }
+  ],
+  "permits_in_analysis_zips": 9604,
+  "permits_citywide_2021_2026": 9747,
+  "existing_units_in_analysis_zips": 435117
+ },
+ "association_permits_per_1000_vs_real_change": {
+  "pearson_r": 0.363,
+  "pearson_p": 0.053,
+  "spearman_rho": 0.404,
+  "spearman_p": 0.0296
+ },
+ "association_permit_counts_vs_real_change": {
+  "pearson_r": 0.228,
+  "spearman_rho": 0.305
+ },
+ "confounder_starting_rent": {
+  "pearson_start_rent_vs_real_change": 0.112,
+  "pearson_intensity_vs_start_rent": 0.493
+ },
+ "quartiles_by_permits_per_1000": {
+  "quartile_size": 7,
+  "bottom_quartile_median_real_change_frac": -0.1823,
+  "top_quartile_median_real_change_frac": -0.1088,
+  "bottom_quartile_zips": [
+   "80014",
+   "80202",
+   "80203",
+   "80237",
+   "80224",
+   "80231",
+   "80227"
+  ],
+  "top_quartile_zips": [
+   "80209",
+   "80223",
+   "80211",
+   "80210",
+   "80238",
+   "80212",
+   "80249"
+  ],
+  "gap_percentage_points": 7.35
+ },
+ "exceptions": {
+  "median_real_change_frac": -0.1173,
+  "high_building_steep_decline": [
+   {
+    "zip": "80238",
+    "permits_per_1000_units": 60.73,
+    "real_change_frac": -0.1267
+   }
+  ],
+  "low_building_shallow_decline": [
+   {
+    "zip": "80224",
+    "permits_per_1000_units": 2.62,
+    "real_change_frac": -0.0452
+   },
+   {
+    "zip": "80227",
+    "permits_per_1000_units": 3.03,
+    "real_change_frac": -0.1006
+   }
+  ],
+  "steepest_decline_zip": {
+   "zip": "80231",
+   "real_change_frac": -0.2032
+  },
+  "shallowest_decline_zip": {
+   "zip": "80219",
+   "real_change_frac": -0.0418
+  }
+ },
+ "sensitivity_key_route": {
+  "route": "assessor situs ZIP primary (permits and stock)",
+  "zips": 27,
+  "permit_coverage_of_headline_population": 0.6525,
+  "spearman_rho": 0.347,
+  "pearson_r": 0.375,
+  "bottom_quartile_median_real_change_frac": -0.145,
+  "top_quartile_median_real_change_frac": -0.103
+ },
+ "sensitivity_no_downtown_core": {
+  "excluded_zips": [
+   "80202",
+   "80203"
+  ],
+  "zips": 27,
+  "spearman_rho": 0.275,
+  "pearson_r": 0.294,
+  "bottom_quartile_median_real_change_frac": -0.1623,
+  "top_quartile_median_real_change_frac": -0.103
+ },
+ "sensitivity_commercial_added": {
+  "commercial_new_building_permits_added": 918,
+  "spearman_rho": 0.414,
+  "pearson_r": 0.343,
+  "bottom_quartile_median_real_change_frac": -0.1823,
+  "top_quartile_median_real_change_frac": -0.1088
+ },
+ "sensitivity_denver_dominant_zips": {
+  "rule": "Denver spine units at least 50 percent of the ZCTA's 2020 Census housing units",
+  "zips": 25,
+  "excluded_zips": [
+   "80014",
+   "80123",
+   "80221",
+   "80227"
+  ],
+  "spearman_rho": 0.438,
+  "pearson_r": 0.405,
+  "bottom_quartile_median_real_change_frac": -0.1855,
+  "top_quartile_median_real_change_frac": -0.103
+ },
+ "sensitivity_early_window": {
+  "permit_window": "2021-01-01 to 2023-12-31",
+  "permits_in_window": 6232,
+  "spearman_rho": 0.403,
+  "pearson_r": 0.339,
+  "bottom_quartile_median_real_change_frac": -0.1823,
+  "top_quartile_median_real_change_frac": -0.1088
+ },
+ "citywide_context": {
+  "median_zip_real_change_frac": -0.1173,
+  "zip_real_change_min_frac": -0.2032,
+  "zip_real_change_max_frac": -0.0418,
+  "zips_with_real_decline": 29,
+  "zips_with_real_increase": 0
+ },
+ "neighborhood_units_check": {
+  "neighborhoods_compared": 71,
+  "pearson_acs_vs_spine_units": 0.952,
+  "median_ratio_spine_to_acs": 1.094
+ },
+ "neighborhood_permits_top10": [
+  {
+   "neighborhood": "Central Park",
+   "permits_nb_2021_2026": 947
+  },
+  {
+   "neighborhood": "DIA",
+   "permits_nb_2021_2026": 701
+  },
+  {
+   "neighborhood": "Gateway - Green Valley Ranch",
+   "permits_nb_2021_2026": 671
+  },
+  {
+   "neighborhood": "West Colfax",
+   "permits_nb_2021_2026": 632
+  },
+  {
+   "neighborhood": "Sunnyside",
+   "permits_nb_2021_2026": 421
+  },
+  {
+   "neighborhood": "Berkeley",
+   "permits_nb_2021_2026": 411
+  },
+  {
+   "neighborhood": "Washington Park",
+   "permits_nb_2021_2026": 382
+  },
+  {
+   "neighborhood": "Sloan Lake",
+   "permits_nb_2021_2026": 303
+  },
+  {
+   "neighborhood": "Overland",
+   "permits_nb_2021_2026": 300
+  },
+  {
+   "neighborhood": "Highland",
+   "permits_nb_2021_2026": 256
+  }
+ ],
+ "neighborhood_rents": {
+  "neighborhoods_with_80pct_coverage": 75,
+  "of_neighborhoods": 78,
+  "steepest_decline": [
+   {
+    "neighborhood": "Indian Creek",
+    "weighted_real_change_frac": -0.2032,
+    "coverage": 1.0
+   },
+   {
+    "neighborhood": "Globeville",
+    "weighted_real_change_frac": -0.1993,
+    "coverage": 1.0
+   },
+   {
+    "neighborhood": "Elyria Swansea",
+    "weighted_real_change_frac": -0.191,
+    "coverage": 1.0
+   },
+   {
+    "neighborhood": "Union Station",
+    "weighted_real_change_frac": -0.1886,
+    "coverage": 1.0
+   },
+   {
+    "neighborhood": "CBD",
+    "weighted_real_change_frac": -0.1876,
+    "coverage": 1.0
+   }
+  ],
+  "smallest_decline": [
+   {
+    "neighborhood": "Mar Lee",
+    "weighted_real_change_frac": -0.0418,
+    "coverage": 0.991
+   },
+   {
+    "neighborhood": "Westwood",
+    "weighted_real_change_frac": -0.0418,
+    "coverage": 0.99
+   },
+   {
+    "neighborhood": "North Park Hill",
+    "weighted_real_change_frac": -0.0459,
+    "coverage": 1.0
+   },
+   {
+    "neighborhood": "Harvey Park",
+    "weighted_real_change_frac": -0.0518,
+    "coverage": 1.0
+   },
+   {
+    "neighborhood": "Barnum",
+    "weighted_real_change_frac": -0.0518,
+    "coverage": 1.0
+   }
+  ]
+ },
+ "zip_table": [
+  {
+   "zip": "80014",
+   "existing_units": 2361,
+   "rent_oct2021_nominal": 1573.36,
+   "rent_oct2026_nominal": 1568.52,
+   "rent_oct2021_real_oct2026_dollars": 1919.91,
+   "rent_oct2026_real": 1568.52,
+   "nominal_change_frac": -0.0031,
+   "real_change_frac": -0.183,
+   "real_peak_month": "2021-12",
+   "real_peak_rent_oct2026_dollars": 1924.48,
+   "real_change_peak_to_latest_frac": -0.185,
+   "permits_nb_2021_2026": 0,
+   "permits_nb_2020_2026": 0,
+   "permits_per_1000_units": 0.0
+  },
+  {
+   "zip": "80123",
+   "existing_units": 6387,
+   "rent_oct2021_nominal": 1713.67,
+   "rent_oct2026_nominal": 1939.11,
+   "rent_oct2021_real_oct2026_dollars": 2091.13,
+   "rent_oct2026_real": 1939.11,
+   "nominal_change_frac": 0.1316,
+   "real_change_frac": -0.0727,
+   "real_peak_month": "2022-07",
+   "real_peak_rent_oct2026_dollars": 2108.72,
+   "real_change_peak_to_latest_frac": -0.0804,
+   "permits_nb_2021_2026": 55,
+   "permits_nb_2020_2026": 56,
+   "permits_per_1000_units": 8.61
+  },
+  {
+   "zip": "80202",
+   "existing_units": 23818,
+   "rent_oct2021_nominal": 1981.89,
+   "rent_oct2026_nominal": 1962.2,
+   "rent_oct2021_real_oct2026_dollars": 2418.43,
+   "rent_oct2026_real": 1962.2,
+   "nominal_change_frac": -0.0099,
+   "real_change_frac": -0.1886,
+   "real_peak_month": "2017-06",
+   "real_peak_rent_oct2026_dollars": 2529.48,
+   "real_change_peak_to_latest_frac": -0.2243,
+   "permits_nb_2021_2026": 0,
+   "permits_nb_2020_2026": 0,
+   "permits_per_1000_units": 0.0
+  },
+  {
+   "zip": "80203",
+   "existing_units": 25358,
+   "rent_oct2021_nominal": 1599.7,
+   "rent_oct2026_nominal": 1596.11,
+   "rent_oct2021_real_oct2026_dollars": 1952.05,
+   "rent_oct2026_real": 1596.11,
+   "nominal_change_frac": -0.0022,
+   "real_change_frac": -0.1823,
+   "real_peak_month": "2022-08",
+   "real_peak_rent_oct2026_dollars": 1962.87,
+   "real_change_peak_to_latest_frac": -0.1868,
+   "permits_nb_2021_2026": 13,
+   "permits_nb_2020_2026": 16,
+   "permits_per_1000_units": 0.51
+  },
+  {
+   "zip": "80204",
+   "existing_units": 30060,
+   "rent_oct2021_nominal": 1855.18,
+   "rent_oct2026_nominal": 1951.21,
+   "rent_oct2021_real_oct2026_dollars": 2263.81,
+   "rent_oct2026_real": 1951.21,
+   "nominal_change_frac": 0.0518,
+   "real_change_frac": -0.1381,
+   "real_peak_month": "2021-08",
+   "real_peak_rent_oct2026_dollars": 2297.8,
+   "real_change_peak_to_latest_frac": -0.1508,
+   "permits_nb_2021_2026": 840,
+   "permits_nb_2020_2026": 1113,
+   "permits_per_1000_units": 27.94
+  },
+  {
+   "zip": "80205",
+   "existing_units": 27475,
+   "rent_oct2021_nominal": 1880.23,
+   "rent_oct2026_nominal": 1937.22,
+   "rent_oct2021_real_oct2026_dollars": 2294.37,
+   "rent_oct2026_real": 1937.22,
+   "nominal_change_frac": 0.0303,
+   "real_change_frac": -0.1557,
+   "real_peak_month": "2021-09",
+   "real_peak_rent_oct2026_dollars": 2312.02,
+   "real_change_peak_to_latest_frac": -0.1621,
+   "permits_nb_2021_2026": 466,
+   "permits_nb_2020_2026": 640,
+   "permits_per_1000_units": 16.96
+  },
+  {
+   "zip": "80206",
+   "existing_units": 19256,
+   "rent_oct2021_nominal": 1764.75,
+   "rent_oct2026_nominal": 1899.03,
+   "rent_oct2021_real_oct2026_dollars": 2153.46,
+   "rent_oct2026_real": 1899.03,
+   "nominal_change_frac": 0.0761,
+   "real_change_frac": -0.1182,
+   "real_peak_month": "2022-02",
+   "real_peak_rent_oct2026_dollars": 2197.93,
+   "real_change_peak_to_latest_frac": -0.136,
+   "permits_nb_2021_2026": 285,
+   "permits_nb_2020_2026": 315,
+   "permits_per_1000_units": 14.8
+  },
+  {
+   "zip": "80207",
+   "existing_units": 11378,
+   "rent_oct2021_nominal": 2005.49,
+   "rent_oct2026_nominal": 2335.0,
+   "rent_oct2021_real_oct2026_dollars": 2447.23,
+   "rent_oct2026_real": 2335.0,
+   "nominal_change_frac": 0.1643,
+   "real_change_frac": -0.0459,
+   "real_peak_month": "2024-08",
+   "real_peak_rent_oct2026_dollars": 2486.54,
+   "real_change_peak_to_latest_frac": -0.0609,
+   "permits_nb_2021_2026": 316,
+   "permits_nb_2020_2026": 413,
+   "permits_per_1000_units": 27.77
+  },
+  {
+   "zip": "80209",
+   "existing_units": 18508,
+   "rent_oct2021_nominal": 2029.24,
+   "rent_oct2026_nominal": 2185.87,
+   "rent_oct2021_real_oct2026_dollars": 2476.21,
+   "rent_oct2026_real": 2185.87,
+   "nominal_change_frac": 0.0772,
+   "real_change_frac": -0.1173,
+   "real_peak_month": "2021-09",
+   "real_peak_rent_oct2026_dollars": 2497.35,
+   "real_change_peak_to_latest_frac": -0.1247,
+   "permits_nb_2021_2026": 632,
+   "permits_nb_2020_2026": 736,
+   "permits_per_1000_units": 34.15
+  },
+  {
+   "zip": "80210",
+   "existing_units": 20899,
+   "rent_oct2021_nominal": 1822.94,
+   "rent_oct2026_nominal": 2008.16,
+   "rent_oct2021_real_oct2026_dollars": 2224.47,
+   "rent_oct2026_real": 2008.16,
+   "nominal_change_frac": 0.1016,
+   "real_change_frac": -0.0972,
+   "real_peak_month": "2021-09",
+   "real_peak_rent_oct2026_dollars": 2238.15,
+   "real_change_peak_to_latest_frac": -0.1028,
+   "permits_nb_2021_2026": 1037,
+   "permits_nb_2020_2026": 1241,
+   "permits_per_1000_units": 49.62
+  },
+  {
+   "zip": "80211",
+   "existing_units": 24977,
+   "rent_oct2021_nominal": 2024.22,
+   "rent_oct2026_nominal": 2201.42,
+   "rent_oct2021_real_oct2026_dollars": 2470.08,
+   "rent_oct2026_real": 2201.42,
+   "nominal_change_frac": 0.0875,
+   "real_change_frac": -0.1088,
+   "real_peak_month": "2021-10",
+   "real_peak_rent_oct2026_dollars": 2470.08,
+   "real_change_peak_to_latest_frac": -0.1088,
+   "permits_nb_2021_2026": 1070,
+   "permits_nb_2020_2026": 1275,
+   "permits_per_1000_units": 42.84
+  },
+  {
+   "zip": "80212",
+   "existing_units": 8823,
+   "rent_oct2021_nominal": 2106.74,
+   "rent_oct2026_nominal": 2418.84,
+   "rent_oct2021_real_oct2026_dollars": 2570.78,
+   "rent_oct2026_real": 2418.84,
+   "nominal_change_frac": 0.1481,
+   "real_change_frac": -0.0591,
+   "real_peak_month": "2023-08",
+   "real_peak_rent_oct2026_dollars": 2600.53,
+   "real_change_peak_to_latest_frac": -0.0699,
+   "permits_nb_2021_2026": 620,
+   "permits_nb_2020_2026": 766,
+   "permits_per_1000_units": 70.27
+  },
+  {
+   "zip": "80216",
+   "existing_units": 15109,
+   "rent_oct2021_nominal": 1941.3,
+   "rent_oct2026_nominal": 1896.8,
+   "rent_oct2021_real_oct2026_dollars": 2368.9,
+   "rent_oct2026_real": 1896.8,
+   "nominal_change_frac": -0.0229,
+   "real_change_frac": -0.1993,
+   "real_peak_month": "2021-09",
+   "real_peak_rent_oct2026_dollars": 2394.85,
+   "real_change_peak_to_latest_frac": -0.208,
+   "permits_nb_2021_2026": 46,
+   "permits_nb_2020_2026": 60,
+   "permits_per_1000_units": 3.04
+  },
+  {
+   "zip": "80218",
+   "existing_units": 18322,
+   "rent_oct2021_nominal": 1430.88,
+   "rent_oct2026_nominal": 1481.85,
+   "rent_oct2021_real_oct2026_dollars": 1746.05,
+   "rent_oct2026_real": 1481.85,
+   "nominal_change_frac": 0.0356,
+   "real_change_frac": -0.1513,
+   "real_peak_month": "2019-09",
+   "real_peak_rent_oct2026_dollars": 1759.73,
+   "real_change_peak_to_latest_frac": -0.1579,
+   "permits_nb_2021_2026": 136,
+   "permits_nb_2020_2026": 144,
+   "permits_per_1000_units": 7.42
+  },
+  {
+   "zip": "80219",
+   "existing_units": 21610,
+   "rent_oct2021_nominal": 1812.2,
+   "rent_oct2026_nominal": 2118.85,
+   "rent_oct2021_real_oct2026_dollars": 2211.36,
+   "rent_oct2026_real": 2118.85,
+   "nominal_change_frac": 0.1692,
+   "real_change_frac": -0.0418,
+   "real_peak_month": "2024-02",
+   "real_peak_rent_oct2026_dollars": 2372.28,
+   "real_change_peak_to_latest_frac": -0.1068,
+   "permits_nb_2021_2026": 217,
+   "permits_nb_2020_2026": 267,
+   "permits_per_1000_units": 10.04
+  },
+  {
+   "zip": "80220",
+   "existing_units": 20253,
+   "rent_oct2021_nominal": 1540.09,
+   "rent_oct2026_nominal": 1683.15,
+   "rent_oct2021_real_oct2026_dollars": 1879.31,
+   "rent_oct2026_real": 1683.15,
+   "nominal_change_frac": 0.0929,
+   "real_change_frac": -0.1044,
+   "real_peak_month": "2023-07",
+   "real_peak_rent_oct2026_dollars": 1918.59,
+   "real_change_peak_to_latest_frac": -0.1227,
+   "permits_nb_2021_2026": 399,
+   "permits_nb_2020_2026": 459,
+   "permits_per_1000_units": 19.7
+  },
+  {
+   "zip": "80221",
+   "existing_units": 2923,
+   "rent_oct2021_nominal": 1582.47,
+   "rent_oct2026_nominal": 1829.54,
+   "rent_oct2021_real_oct2026_dollars": 1931.03,
+   "rent_oct2026_real": 1829.54,
+   "nominal_change_frac": 0.1561,
+   "real_change_frac": -0.0526,
+   "real_peak_month": "2023-03",
+   "real_peak_rent_oct2026_dollars": 2032.44,
+   "real_change_peak_to_latest_frac": -0.0998,
+   "permits_nb_2021_2026": 61,
+   "permits_nb_2020_2026": 101,
+   "permits_per_1000_units": 20.87
+  },
+  {
+   "zip": "80222",
+   "existing_units": 13361,
+   "rent_oct2021_nominal": 1488.14,
+   "rent_oct2026_nominal": 1590.56,
+   "rent_oct2021_real_oct2026_dollars": 1815.92,
+   "rent_oct2026_real": 1590.56,
+   "nominal_change_frac": 0.0688,
+   "real_change_frac": -0.1241,
+   "real_peak_month": "2022-05",
+   "real_peak_rent_oct2026_dollars": 1862.87,
+   "real_change_peak_to_latest_frac": -0.1462,
+   "permits_nb_2021_2026": 395,
+   "permits_nb_2020_2026": 424,
+   "permits_per_1000_units": 29.56
+  },
+  {
+   "zip": "80223",
+   "existing_units": 11193,
+   "rent_oct2021_nominal": 1736.52,
+   "rent_oct2026_nominal": 1873.98,
+   "rent_oct2021_real_oct2026_dollars": 2119.02,
+   "rent_oct2026_real": 1873.98,
+   "nominal_change_frac": 0.0792,
+   "real_change_frac": -0.1156,
+   "real_peak_month": "2022-07",
+   "real_peak_rent_oct2026_dollars": 2140.76,
+   "real_change_peak_to_latest_frac": -0.1246,
+   "permits_nb_2021_2026": 410,
+   "permits_nb_2020_2026": 492,
+   "permits_per_1000_units": 36.63
+  },
+  {
+   "zip": "80224",
+   "existing_units": 10700,
+   "rent_oct2021_nominal": 1423.61,
+   "rent_oct2026_nominal": 1658.58,
+   "rent_oct2021_real_oct2026_dollars": 1737.17,
+   "rent_oct2026_real": 1658.58,
+   "nominal_change_frac": 0.1651,
+   "real_change_frac": -0.0452,
+   "real_peak_month": "2024-10",
+   "real_peak_rent_oct2026_dollars": 1838.34,
+   "real_change_peak_to_latest_frac": -0.0978,
+   "permits_nb_2021_2026": 28,
+   "permits_nb_2020_2026": 37,
+   "permits_per_1000_units": 2.62
+  },
+  {
+   "zip": "80227",
+   "existing_units": 4289,
+   "rent_oct2021_nominal": 1629.57,
+   "rent_oct2026_nominal": 1788.49,
+   "rent_oct2021_real_oct2026_dollars": 1988.5,
+   "rent_oct2026_real": 1788.49,
+   "nominal_change_frac": 0.0975,
+   "real_change_frac": -0.1006,
+   "real_peak_month": "2021-09",
+   "real_peak_rent_oct2026_dollars": 1997.46,
+   "real_change_peak_to_latest_frac": -0.1046,
+   "permits_nb_2021_2026": 13,
+   "permits_nb_2020_2026": 15,
+   "permits_per_1000_units": 3.03
+  },
+  {
+   "zip": "80230",
+   "existing_units": 5864,
+   "rent_oct2021_nominal": 1820.38,
+   "rent_oct2026_nominal": 1891.95,
+   "rent_oct2021_real_oct2026_dollars": 2221.34,
+   "rent_oct2026_real": 1891.95,
+   "nominal_change_frac": 0.0393,
+   "real_change_frac": -0.1483,
+   "real_peak_month": "2022-04",
+   "real_peak_rent_oct2026_dollars": 2291.78,
+   "real_change_peak_to_latest_frac": -0.1745,
+   "permits_nb_2021_2026": 76,
+   "permits_nb_2020_2026": 84,
+   "permits_per_1000_units": 12.96
+  },
+  {
+   "zip": "80231",
+   "existing_units": 12731,
+   "rent_oct2021_nominal": 1513.52,
+   "rent_oct2026_nominal": 1471.63,
+   "rent_oct2021_real_oct2026_dollars": 1846.89,
+   "rent_oct2026_real": 1471.63,
+   "nominal_change_frac": -0.0277,
+   "real_change_frac": -0.2032,
+   "real_peak_month": "2022-07",
+   "real_peak_rent_oct2026_dollars": 1879.0,
+   "real_change_peak_to_latest_frac": -0.2168,
+   "permits_nb_2021_2026": 38,
+   "permits_nb_2020_2026": 64,
+   "permits_per_1000_units": 2.98
+  },
+  {
+   "zip": "80237",
+   "existing_units": 16176,
+   "rent_oct2021_nominal": 1714.7,
+   "rent_oct2026_nominal": 1795.83,
+   "rent_oct2021_real_oct2026_dollars": 2092.38,
+   "rent_oct2026_real": 1795.83,
+   "nominal_change_frac": 0.0473,
+   "real_change_frac": -0.1417,
+   "real_peak_month": "2022-08",
+   "real_peak_rent_oct2026_dollars": 2112.15,
+   "real_change_peak_to_latest_frac": -0.1498,
+   "permits_nb_2021_2026": 10,
+   "permits_nb_2020_2026": 13,
+   "permits_per_1000_units": 0.62
+  },
+  {
+   "zip": "80238",
+   "existing_units": 15594,
+   "rent_oct2021_nominal": 1951.85,
+   "rent_oct2026_nominal": 2080.11,
+   "rent_oct2021_real_oct2026_dollars": 2381.77,
+   "rent_oct2026_real": 2080.11,
+   "nominal_change_frac": 0.0657,
+   "real_change_frac": -0.1267,
+   "real_peak_month": "2020-01",
+   "real_peak_rent_oct2026_dollars": 2474.93,
+   "real_change_peak_to_latest_frac": -0.1595,
+   "permits_nb_2021_2026": 947,
+   "permits_nb_2020_2026": 1075,
+   "permits_per_1000_units": 60.73
+  },
+  {
+   "zip": "80239",
+   "existing_units": 13801,
+   "rent_oct2021_nominal": 1519.78,
+   "rent_oct2026_nominal": 1709.53,
+   "rent_oct2021_real_oct2026_dollars": 1854.53,
+   "rent_oct2026_real": 1709.53,
+   "nominal_change_frac": 0.1249,
+   "real_change_frac": -0.0782,
+   "real_peak_month": "2023-11",
+   "real_peak_rent_oct2026_dollars": 1864.33,
+   "real_change_peak_to_latest_frac": -0.083,
+   "permits_nb_2021_2026": 68,
+   "permits_nb_2020_2026": 77,
+   "permits_per_1000_units": 4.93
+  },
+  {
+   "zip": "80246",
+   "existing_units": 6017,
+   "rent_oct2021_nominal": 1344.45,
+   "rent_oct2026_nominal": 1357.83,
+   "rent_oct2021_real_oct2026_dollars": 1640.58,
+   "rent_oct2026_real": 1357.83,
+   "nominal_change_frac": 0.01,
+   "real_change_frac": -0.1723,
+   "real_peak_month": "2021-10",
+   "real_peak_rent_oct2026_dollars": 1640.58,
+   "real_change_peak_to_latest_frac": -0.1723,
+   "permits_nb_2021_2026": 72,
+   "permits_nb_2020_2026": 78,
+   "permits_per_1000_units": 11.97
+  },
+  {
+   "zip": "80247",
+   "existing_units": 9442,
+   "rent_oct2021_nominal": 1723.69,
+   "rent_oct2026_nominal": 1861.32,
+   "rent_oct2021_real_oct2026_dollars": 2103.35,
+   "rent_oct2026_real": 1861.32,
+   "nominal_change_frac": 0.0798,
+   "real_change_frac": -0.1151,
+   "real_peak_month": "2021-11",
+   "real_peak_rent_oct2026_dollars": 2103.7,
+   "real_change_peak_to_latest_frac": -0.1152,
+   "permits_nb_2021_2026": 43,
+   "permits_nb_2020_2026": 46,
+   "permits_per_1000_units": 4.55
+  },
+  {
+   "zip": "80249",
+   "existing_units": 18432,
+   "rent_oct2021_nominal": 1770.14,
+   "rent_oct2026_nominal": 1966.48,
+   "rent_oct2021_real_oct2026_dollars": 2160.03,
+   "rent_oct2026_real": 1966.48,
+   "nominal_change_frac": 0.1109,
+   "real_change_frac": -0.0896,
+   "real_peak_month": "2023-10",
+   "real_peak_rent_oct2026_dollars": 2206.15,
+   "real_change_peak_to_latest_frac": -0.1086,
+   "permits_nb_2021_2026": 1311,
+   "permits_nb_2020_2026": 1517,
+   "permits_per_1000_units": 71.13
+  }
+ ]
+}
